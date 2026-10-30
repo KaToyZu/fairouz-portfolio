@@ -1,0 +1,534 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio von Fairouz Boudaoud, Informatikstudentin mit Interesse an Web- und Softwareentwicklung.">
+
+    <title>Fairouz Boudaoud | Informatik</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#start" class="logo">FB<span>.</span></a>
+
+            <button class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Menü öffnen"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#kenntnisse">Kenntnisse</a></li>
+                <li><a href="#projekte">Projekte</a></li>
+                <li><a href="#erfahrung">Erfahrung</a></li>
+                <li><a href="#kontakt" class="nav-contact">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero section" id="start">
+            <div class="container hero-grid">
+
+                <div class="hero-content">
+                    <p class="eyebrow">
+                        INFORMATIKSTUDENTIN · WEBENTWICKLUNG
+                    </p>
+
+                    <h1>
+                        Hallo, ich bin <span>Fairouz Boudaoud.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Ich studiere Informatik an der USTHB in Algier.
+                        Mich interessieren Webtechnologien, Programmierung
+                        und die Entwicklung praktischer digitaler Lösungen.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projekte" class="btn btn-primary">
+                            Meine Projekte
+                            <span aria-hidden="true">↗</span>
+                        </a>
+
+                        <a href="#kontakt" class="btn btn-secondary">
+                            Kontakt aufnehmen
+                        </a>
+                    </div>
+
+                    <div class="hero-location">
+                        <span class="status-dot"></span>
+                        Algier, Algerien
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="code-card">
+                        <div class="code-header">
+                            <div class="window-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <span>about-me.js</span>
+                        </div>
+
+                        <div class="code-body">
+                            <p><span class="purple">const</span> developer = {</p>
+                            <p class="indent">
+                                name: <span class="green">"Fairouz"</span>,
+                            </p>
+                            <p class="indent">
+                                field: <span class="green">"Informatik"</span>,
+                            </p>
+                            <p class="indent">skills: [</p>
+                            <p class="indent indent-more">
+                                <span class="green">"HTML"</span>,
+                                <span class="green">"CSS"</span>,
+                            </p>
+                            <p class="indent indent-more">
+                                <span class="green">"JavaScript"</span>,
+                                <span class="green">"Java"</span>
+                            </p>
+                            <p class="indent">],</p>
+                            <p class="indent">
+                                curious: <span class="purple">true</span>
+                            </p>
+                            <p>};</p>
+                            <p class="comment">
+                                // Lernen. Entwickeln. Wachsen.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="floating-card floating-top">
+                        <span class="floating-icon">✦</span>
+                        <div>
+                            <strong>Web Development</strong>
+                            <small>Mit Leidenschaft lernen</small>
+                        </div>
+                    </div>
+
+                    <div class="floating-card floating-bottom">
+                        <span class="mini-dot"></span>
+                        Open to opportunities
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROFIL -->
+        <section class="section" id="profil">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">LERNEN · ENTWICKELN · WACHSEN</p>
+                    <h2>Über mich<span class="accent">.</span></h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            Ich bin Informatikstudentin im Studiengang ISIL
+                            (Ingenieurwesen für Informatiksysteme und Software)
+                            an der USTHB in Algier.
+                        </p>
+
+                        <p>
+                            Neben meinem Studium arbeite ich an persönlichen
+                            Webprojekten und universitären Programmieraufgaben.
+                            Dadurch erweitere ich meine Kenntnisse in der
+                            Webentwicklung, in Algorithmen und in der
+                            objektorientierten Programmierung.
+                        </p>
+
+                        <p>
+                            Ich bin neugierig, motiviert und bereit, Neues
+                            zu lernen. Mein Ziel ist es, meine technischen
+                            Fähigkeiten in einem professionellen Umfeld
+                            weiterzuentwickeln.
+                        </p>
+                    </div>
+
+                    <div class="about-card">
+                        <span class="about-card-icon">⌘</span>
+                        <p class="about-card-label">MEINE MOTIVATION</p>
+                        <h3>Aus Ideen werden Lösungen.</h3>
+                        <p>
+                            Ich verbinde logisches Denken mit Kreativität,
+                            um digitale Projekte zu entwickeln und dabei
+                            ständig dazuzulernen.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KENNTNISSE -->
+        <section class="section section-alt" id="kenntnisse">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">MEIN TECH-STACK</p>
+                    <h2>Technische Kenntnisse<span class="accent">.</span></h2>
+                    <p>Technologien und Werkzeuge, mit denen ich arbeite.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="skill-card">
+                        <span class="skill-number">01</span>
+                        <h3>HTML</h3>
+                        <p>Struktur und semantischer Aufbau von Webseiten.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-number">02</span>
+                        <h3>CSS</h3>
+                        <p>Layouts, Gestaltung und responsive Webseiten.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-number">03</span>
+                        <h3>JavaScript</h3>
+                        <p>Grundlagen der interaktiven Webentwicklung.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-number">04</span>
+                        <h3>C</h3>
+                        <p>Grundlagen der Programmierung und Algorithmen.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-number">05</span>
+                        <h3>Java</h3>
+                        <p>Objektorientierte Programmierung.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-number">06</span>
+                        <h3>Git & GitHub</h3>
+                        <p>Versionskontrolle und Zusammenarbeit an Projekten.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <span class="skill-number">07</span>
+                        <h3>Linux</h3>
+                        <p>Grundlagen des Systems und der Kommandozeile.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJEKTE -->
+        <section class="section" id="projekte">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">AUSGEWÄHLTE ARBEITEN</p>
+                    <h2>Meine Projekte<span class="accent">.</span></h2>
+                    <p>Persönliche und universitäre Programmierprojekte.</p>
+                </div>
+
+                <div class="projects-grid">
+
+                    <article class="project-card">
+                        <div class="project-visual studyflow-visual">
+                            <div class="mock-window">
+                                <div class="mock-top">
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <div class="mock-content">
+                                    <div class="mock-sidebar"></div>
+                                    <div class="mock-main">
+                                        <div class="mock-line"></div>
+                                        <div class="mock-line short"></div>
+                                        <div class="mock-blocks">
+                                            <span></span><span></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="project-index">01</span>
+                        </div>
+
+                        <div class="project-info">
+                            <p class="project-category">WEBENTWICKLUNG</p>
+                            <h3>StudyFlow</h3>
+                            <p>
+                                Ein Webprojekt, mit dem ich meine Kenntnisse
+                                in der Gestaltung und Entwicklung von Webseiten
+                                praktisch anwende.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <a class="project-link"
+                               href="https://katoyzu.github.io/studyflow/"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Projekt ansehen <span>↗</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-visual wordle-visual">
+                            <div class="word-grid" aria-hidden="true">
+                                <span class="tile tile-correct">W</span>
+                                <span class="tile tile-present">O</span>
+                                <span class="tile">R</span>
+                                <span class="tile">D</span>
+                                <span class="tile">L</span>
+                                <span class="tile">E</span>
+                            </div>
+                            <span class="project-index">02</span>
+                        </div>
+
+                        <div class="project-info">
+                            <p class="project-category">TEAMPROJEKT</p>
+                            <h3>Wordle Game</h3>
+                            <p>
+                                Ein Wortspiel, bei dem man ein verborgenes
+                                Wort mit logischem Denken und mehreren
+                                Versuchen erraten muss.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>Programmierung</span>
+                                <span>Logik</span>
+                                <span>Teamarbeit</span>
+                            </div>
+
+                            <a class="project-link"
+                               href="https://github.com/aissa-lf/Wordlegame"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Auf GitHub ansehen <span>↗</span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-visual list-visual">
+                            <div class="shopping-preview">
+                                <p>Meine Einkaufsliste</p>
+                                <div class="shopping-row">
+                                    <span class="check-mark">✓</span>
+                                    <span></span>
+                                </div>
+                                <div class="shopping-row">
+                                    <span class="check-mark">✓</span>
+                                    <span></span>
+                                </div>
+                                <div class="shopping-row">
+                                    <span class="empty-check"></span>
+                                    <span></span>
+                                </div>
+                                <div class="shopping-row">
+                                    <span class="empty-check"></span>
+                                    <span></span>
+                                </div>
+                            </div>
+                            <span class="project-index">03</span>
+                        </div>
+
+                        <div class="project-info">
+                            <p class="project-category">UNIVERSITÄTSPROJEKT</p>
+                            <h3>Shopping List Manager</h3>
+                            <p>
+                                Ein Algorithmikprojekt zur Verwaltung einer
+                                Einkaufsliste mit Funktionen zum Hinzufügen,
+                                Suchen und Löschen von Elementen.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>C</span>
+                                <span>Algorithmen</span>
+                                <span>Datenstrukturen</span>
+                            </div>
+
+                            <a class="project-link"
+                               href="https://github.com/merabetkenza/Projet-algo"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Auf GitHub ansehen <span>↗</span>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ERFAHRUNG -->
+        <section class="section section-alt" id="erfahrung">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">MEIN WEG</p>
+                    <h2>Ausbildung & Erfahrung<span class="accent">.</span></h2>
+                </div>
+
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <div class="timeline-date">2023 – heute</div>
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Informatikstudium – USTHB</h3>
+                            <p class="timeline-subtitle">
+                                ISIL · Algier, Algerien
+                            </p>
+                            <p>
+                                Studium der Informatik mit Inhalten aus
+                                Programmierung, Algorithmen, Datenstrukturen
+                                und Softwareentwicklung.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-date">Jan. – März 2024</div>
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Praktikum in der Webentwicklung</h3>
+                            <p class="timeline-subtitle">Neuron Cowork</p>
+                            <p>
+                                Praktische Erfahrung bei der Arbeit an einer
+                                Webpräsenz und beim Einsatz von Webtechnologien.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-date">Laufend</div>
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Persönliche und universitäre Projekte</h3>
+                            <p>
+                                Entwicklung eigener Webseiten und Mitarbeit
+                                an Programmierprojekten im Rahmen des Studiums.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPRACHEN -->
+        <section class="section" id="sprachen">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">SPRACHKENNTNISSE</p>
+                    <h2>Sprachen<span class="accent">.</span></h2>
+                </div>
+
+                <div class="languages-grid">
+                    <div class="language-item">
+                        <div class="language-labels">
+                            <h3>Arabisch</h3>
+                            <span>Muttersprache</span>
+                        </div>
+                        <div class="language-track">
+                            <div class="language-fill fill-native"></div>
+                        </div>
+                    </div>
+
+                    <div class="language-item">
+                        <div class="language-labels">
+                            <h3>Französisch</h3>
+                            <span>C1</span>
+                        </div>
+                        <div class="language-track">
+                            <div class="language-fill fill-c1"></div>
+                        </div>
+                    </div>
+
+                    <div class="language-item">
+                        <div class="language-labels">
+                            <h3>Englisch</h3>
+                            <span>B2</span>
+                        </div>
+                        <div class="language-track">
+                            <div class="language-fill fill-b2"></div>
+                        </div>
+                    </div>
+
+                    <div class="language-item">
+                        <div class="language-labels">
+                            <h3>Deutsch</h3>
+                            <span>B1 · B2-Vorbereitung</span>
+                        </div>
+                        <div class="language-track">
+                            <div class="language-fill fill-b1"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KONTAKT -->
+        <section class="section contact-section" id="kontakt">
+            <div class="container contact-inner">
+                <p class="eyebrow">KONTAKT</p>
+                <h2>Lass uns über Möglichkeiten sprechen<span class="accent">.</span></h2>
+
+                <p class="contact-description">
+                    Ich freue mich über interessante Projekte, neue
+                    Herausforderungen und berufliche Möglichkeiten
+                    im Bereich Informatik.
+                </p>
+
+                <div class="contact-buttons">
+                    <a class="btn btn-primary"
+                       href="mailto:boudaoud.fairouz04@gmail.com">
+                        E-Mail senden <span>↗</span>
+                    </a>
+
+                    <a class="btn btn-secondary"
+                       href="https://github.com/KaToyZu"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub-Profil <span>↗</span>
+                    </a>
+                </div>
+
+                <a class="email-address"
+                   href="mailto:boudaoud.fairouz04@gmail.com">
+                    boudaoud.fairouz04@gmail.com
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a href="#start" class="logo">FB<span>.</span></a>
+            <p>© <span id="current-year"></span> Fairouz Boudaoud</p>
+            <a href="#start" class="back-to-top">Nach oben ↑</a>
+        </div>
+    </footer>
+
+</body>
+</html>
+
